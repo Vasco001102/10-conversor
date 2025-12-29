@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>Conversor Temperaturas</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="ameno">
+
+<div class="container">
+
+<h1>Conversor de Temperaturas</h1>
+
+<table>
+<tr>
+<td width="50%">
+
+<form id="formCelsius">
+<h3>De Celsius para:</h3>
+<input type="number" step="0.1" id="celsiusInput" placeholder="Graus Celsius" oninput="mudarFundo(this.value)">
+<br>
+<button type="button" onclick="celsiusParaFahrenheit()">→ Fahrenheit</button>
+<button type="button" onclick="celsiusParaKelvin()">→ Kelvin</button>
+<div class="resultado" id="resultCelsius"></div>
+</form>
+
+</td>
+<td width="50%">
+
+<form id="formFahrenheit">
+<h3>De Fahrenheit para:</h3>
+<input type="number" step="0.1" id="fahrenheitInput" placeholder="Graus Fahrenheit" oninput="mudarFundoF(this.value)">
+<br>
+<button type="button" onclick="fahrenheitParaCelsius()">→ Celsius</button>
+<button type="button" onclick="fahrenheitParaKelvin()">→ Kelvin</button>
+<div class="resultado" id="resultFahrenheit"></div>
+</form>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<form id="formKelvin">
+<h3>De Kelvin para:</h3>
+<input type="number" step="0.1" id="kelvinInput" placeholder="Graus Kelvin" oninput="mudarFundoK(this.value)">
+<br>
+<button type="button" onclick="kelvinParaCelsius()">→ Celsius</button>
+<button type="button" onclick="kelvinParaFahrenheit()">→ Fahrenheit</button>
+<div class="resultado" id="resultKelvin"></div>
+</form>
+
+</td>
+</table>
+
+<div class="info">
+<strong>Fórmulas usadas:</strong><br>
+• Celsius para Fahrenheit: F = (C × 9/5) + 32<br>
+• Fahrenheit para Celsius: C = (F - 32) × 5/9<br>
+• Celsius para Kelvin: K = C + 273.15<br>
+• Kelvin para Celsius: C = K - 273.15<br>
+• Fahrenheit para Kelvin: K = (F - 32) × 5/9 + 273.15<br>
+• Kelvin para Fahrenheit: F = (K - 273.15) × 9/5 + 32<br><br>
+Fonte: <a href="https://www.nist.gov/pml/owm/si-units-temperature" target="_blank">NIST - Unidades SI de Temperatura</a>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
